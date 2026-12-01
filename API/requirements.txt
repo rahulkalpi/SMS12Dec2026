@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+pyodbc
+python-dotenv
+bcrypt>=4.0.1
+PyJWT
+python-multipart
