@@ -29,7 +29,6 @@ app = FastAPI(title="School Management System API", lifespan=lifespan)
 origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
-    "http://localhost:5174",  # second dev server used for previews
 ]
 
 app.add_middleware(

@@ -33,3 +33,9 @@ npm-debug.log*
 # Python testing/cache
 .pytest_cache/
 .mypy_cache/
+
+# App data written at runtime (uploaded study material)
+API/uploads/
+
+# Local Claude Code settings
+.claude/settings.local.json
